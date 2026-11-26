@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Patricio 👋
 
-<!--
-**PatricioTurrubiartes/PatricioTurrubiartes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems Engineering student in San Luis Potosí, Mexico.
 
-Here are some ideas to get you started:
+## What I'm learning
+- Python (pandas, matplotlib)
+- SQL
+- Power BI
+- IBM Data Science Professional Certificate (in progress)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Goal
+Junior data analyst / BI role. Open to internships, part-time work and freelance projects.
+
+## Currently working on
+- Python Project for Data Science (IBM)
+- A project with open data from Mexico (INEGI)
