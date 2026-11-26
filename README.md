@@ -12,5 +12,5 @@ Systems Engineering student in San Luis Potosí, Mexico.
 Junior data analyst / BI role. Open to internships, part-time work and freelance projects.
 
 ## Currently working on
-- Python Project for Data Science (IBM)
-- A project with open data from Mexico (INEGI)
+- IBM Python for Data Science, AI & Development (finishing)
+- Python Project for Data Science (IBM, starting soon)
